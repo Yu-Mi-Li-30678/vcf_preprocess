@@ -1,0 +1,37 @@
+# VCF files
+*.vcf
+*.vcf.gz
+*.vcf.gz.tbi
+
+# PLINK files
+*.bed
+*.bim
+*.fam
+*.map
+*.ped
+*.nosex
+*.nof
+
+# Intermediate files
+*.log
+list.txt
+*_tmp
+*_snps.txt
+buildmap.txt
+ref_alleles.txt
+flip_list.txt
+exclusion.txt
+all_difference.txt
+still_dif.txt
+
+# Data directories
+origin_data/
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# OS
+.DS_Store
+Thumbs.db
